@@ -2,6 +2,8 @@
 Use the Unity package manager to import the package from GitHub with te following url:
 **https://github.com/3Dimensions-NL/Localization.git**
 
+![PackageUrl](https://github.com/user-attachments/assets/a4888626-eb31-4865-9de1-afb6e7caae95)
+
 # 2 Import the samples
 The samples contain important starter files for your localization and some examples of how you can use the package.
 Go to the samples tab in the Unity Package Manager to import the samples.
