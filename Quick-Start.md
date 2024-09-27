@@ -18,10 +18,10 @@ Go to the samples tab in the Unity Package Manager to import the samples.
 You can find the folder here: **Assets/Samples/3Dimensions Localization/(version number)/Sample assets**
 
 # 3 Creating localization languages
-In the samples folder under **Localizations** you will find to premade 'LanguageObjects'.
+In the samples folder under **Localizations** you will find to premade 'Language Objects'.
 
 These are scriptable objects that define the available languages in your project.
-Every Language Objects needs a corresponding Flag and a list of locales (f.e. en-US for United States English, but also en-UK for United Kingdom)
+Every Language Object needs a corresponding Flag and a list of locales (f.e. en-US for United States English, but also en-UK for United Kingdom)
 
 ![Languages](https://github.com/user-attachments/assets/ceef4721-c4be-4233-9a85-963d1f55b83f)
 
