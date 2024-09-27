@@ -22,7 +22,7 @@ You can make new ones simply by duplicating one of these and renaming them and f
 
 ![LanguageObject](https://github.com/user-attachments/assets/6fa187cf-e626-4463-881b-e3e2733e75f7)
 
-# 4 Creating a Translation Asset
+# 4 Creating Translation Assets
 In a Unity Project window, navigate to a folder where you want to store your translations.
 
 Rightclick somewhere in the project window and navigate to **Create > 3Dimensions > Localization**
@@ -35,7 +35,7 @@ Now select your newly created Translation Asset and add some translation info.
 
 ![Translation](https://github.com/user-attachments/assets/e4c487b0-b534-42ca-a9f0-51fa39272bf5)
 
-# 5 Adding the Translation Asset to a object
+# 5 Adding a Translation Asset to a object
 On the GameObject you want to translate, Click the "Add Component" button in the inspector and add the **TranslationComponent**.
 
 This is a generic component that can translate other Unity components.
