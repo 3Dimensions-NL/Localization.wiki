@@ -25,11 +25,12 @@ In the samples folder under **Localizations** you will find to premade 'Language
 These are scriptable objects that define the available languages in your project.
 Every Language Object needs a corresponding Flag and a list of locales (f.e. en-US for United States English, but also en-UK for United Kingdom)
 
-Flags can be downloaded from Wikipedia: https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states
-
 You can make new ones simply by duplicating one of these and renaming them and filling the needed data.
 
 ![LanguageObject](https://github.com/user-attachments/assets/6fa187cf-e626-4463-881b-e3e2733e75f7)
+
+* Flags can be downloaded from **[Wikipedia](https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states)**
+* SAP created a list of locales and can be found **[here](https://help.sap.com/docs/SAP_BUSINESSOBJECTS_BUSINESS_INTELLIGENCE_PLATFORM/09382741061c40a989fae01e61d54202/46758c5e6e041014910aba7db0e91070.html)**
 
 # 4 Creating Translation Assets
 Translations can be three things (for now):
