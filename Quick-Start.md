@@ -98,7 +98,7 @@ You can change te folder at any time you want, but remember that the editor wind
 Another neat feature is that you can export or import csv files to create or update translations in bulk.
 The csv needs to be (off course) in the right format. The easiest way is to create a few string translations assets and export the file to see the csv structure.
 
-Unfortunately this does not work for sprits or audio clips... duh!
+Unfortunately this does not work for sprites or audio clips... duh!
 
 # That are the basics!
 Alright, you can now create a localized unity project!
