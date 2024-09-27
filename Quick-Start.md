@@ -12,12 +12,15 @@ You can find the folder here: **Assets/Samples/3Dimensions Localization/(version
 
 # 3 Creating localization languages
 In the samples folder under **Localizations** you will find to premade 'LanguageObjects'.
+
 These are scriptable objects that define the available languages in your project.
 Every Language Objects needs a corresponding Flag and a list of locales (f.e. en-US for United States English, but also en-UK for United Kingdom)
 
 ![Languages](https://github.com/user-attachments/assets/ceef4721-c4be-4233-9a85-963d1f55b83f)
 
 You can make new ones simply by duplicating one of these and renaming them and filling the needed data.
+
+![LanguageObject](https://github.com/user-attachments/assets/6fa187cf-e626-4463-881b-e3e2733e75f7)
 
 # 4 Creating a Translation Asset
 In a Unity Project window, navigate to a folder where you want to store your translations.
@@ -74,7 +77,7 @@ You can off course style it the way you want.
 We also added an editor window if you want to change multiple translations at once.
 The window is found in the top menu under: **3Dimensions > Localization > Localization Editor**
 
-![LocalizationEditor](https://github.com/user-attachments/assets/933e6552-247d-40cd-b98e-25181940ac55)
+![LocalizationEditor](https://github.com/user-attachments/assets/41063744-febf-46f8-880f-1b49769ce9b0)
 
 When you open it for the first time, you will get the question to specify a folder for your translations.
 After that, all new translation (created by the editor window) will be stored in this folder.
