@@ -23,6 +23,8 @@ In the samples folder under **Localizations** you will find to premade 'Language
 These are scriptable objects that define the available languages in your project.
 Every Language Object needs a corresponding Flag and a list of locales (f.e. en-US for United States English, but also en-UK for United Kingdom)
 
+Flags can be downloaded from Wikipedia: https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states
+
 ![Languages](https://github.com/user-attachments/assets/ceef4721-c4be-4233-9a85-963d1f55b83f)
 
 You can make new ones simply by duplicating one of these and renaming them and filling the needed data.
