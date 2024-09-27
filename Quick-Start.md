@@ -4,6 +4,11 @@ Use the Unity package manager to import the package from GitHub with te followin
 
 ![PackageUrl](https://github.com/user-attachments/assets/a4888626-eb31-4865-9de1-afb6e7caae95)
 
+> **Note:**
+>
+> *If Unity gives the error that it cannot find a Git executable, install one from here: https://git-scm.com/downloads and close (yes also from the taskbar) the Unity editor and Unity Hub.
+> Restart Unity and everything should be fine.*
+
 # 2 Import the samples
 The samples contain important starter files for your localization and some examples of how you can use the package.
 Go to the samples tab in the Unity Package Manager to import the samples.
