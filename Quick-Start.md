@@ -23,11 +23,16 @@ You can make new ones simply by duplicating one of these and renaming them and f
 ![LanguageObject](https://github.com/user-attachments/assets/6fa187cf-e626-4463-881b-e3e2733e75f7)
 
 # 4 Creating Translation Assets
+Translations can be three things (for now):
+* A string
+* A sprite (image)
+* A audio clip
+
 In a Unity Project window, navigate to a folder where you want to store your translations.
 
 Rightclick somewhere in the project window and navigate to **Create > 3Dimensions > Localization**
 
-Select the translation asset type you want to create, like string, sprite or audio clip, and name it to something logical.
+Select the translation asset type you want to create (string, sprite or audio clip) and name it to something logical.
 
 ![Creation menu](https://github.com/user-attachments/assets/69e042f4-2bf6-4a38-a2b5-78d10f6f2391)
 
